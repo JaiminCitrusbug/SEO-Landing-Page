@@ -1,0 +1,100 @@
+# Citrusbug LP Template
+
+We’re a software development agency specializing in AI-driven solutions. Our focus is on helping business decision-makers and CTOs build innovative, AI-rich software. Based on this, create a landing page with below structure and following the guidelines within it.
+
+**Guidelines to follow for content generation for each H2s and H3s and content under them:**
+
+- Use target keywords naturally, both in phrase match and broad match variations in your answer
+- Include synonyms and related terms to widen semantic coverage in answers.
+- Stick to LLM friendly ways of generating content: conversastional, standalone answers, query-fanout, real world experiences/examples
+- whole location specific content as much as possible to address the country specific audience
+- Also use industry-specific jargons for relativity
+
+Target Keyword: Healthcare App Development Company in USA
+
+Define Meta Title and Description of the Page
+
+Meta Title: [Target Keyword]
+
+Meta Description: Generate it with below guidelines.
+
+Guidelines
+
+- Should be around 150-160 characters
+- Should contain primary keyword within the first 10 words (in first half of description)
+- The second half of the meta description should include one of the secondary keywords (pick related semantic keyword), either as a phrase match or naturally woven into the context of the sentence.
+- Should be in a conversational tone for our target audience
+
+Follow below Structure of the page:
+
+1. Hero section 
+
+H1: Meta Title
+
+Text below H1 is meta description
+
+1. Services Section
+
+H2: Generate using target keyword where we list our services
+
+Under this there will be six subheadings (H3s). Each H3 will be name of service we offer followed by description of it which should be around 250-300 characters.
+
+3. AI Section
+
+H2: We’re AI Powered [Target Keyword]
+Under this section write 3 paragraphs (each of 250-350 characters) explaining AI capabilities of our company.
+
+4. Arrange a Call
+
+H2: Schedule a call with Developer
+
+Write 2 lines on how scheduling call with our developers will help you in your business.
+
+1. Regulatory Compliance
+
+H2: Generate Title connecting target keyword with compliances
+
+Under this, there will be 3-6 subheadings (H3s). Each H3 will name of compliance standard that we follow and under each H3, there should be one line (200-250 characters) explaining about the compliance and its importance.
+
+6. Development Cost
+H2:  Generate Title connecting target keyword with Cost
+
+Write 2-3 lines about it (tell them the extreme lower and upper cap of cost and ask them to share their requirements for exact costings and estimates)
+
+1. using Next-Gen Technologies for Development
+
+H2: Generate Title connecting target keyword with Next Gen Development Technologies
+
+Under this, there will be 3-4 subheadings (H3s). Each H3 will name of technology that we use and under each H3, there should be one line (200-250 characters) explaining about the technology and its importance.
+
+1. Development Process We Follow
+
+H2: Generate Title connecting target keyword with Development Process
+Our process is of 4 steps: Discover, Design, Build, Deliver
+Now use each step as H3, and write one line (100-150 characters) under each H3.
+
+1. Why Choose Our Company
+
+H2: Why Choose Citrusbug for [Target Keyword]
+
+Below are our USPs, use each of them as H3 and write 25 words for each H3.
+
+1. Transparency & Integrity
+2. On-Time Delivery
+3. Cost-Efficient
+4. Vast Technical Knowledge
+5. QA and Testing
+6. 24x7 Availability
+
+1. FAQs
+
+H2: FAQs for [Target Keyword]
+
+1. Write 6-10 FAQs on [Target Keyword] following rules below:
+
+**Rules to follow for questions:**
+
+- Consider questions from Google's PAA section for target keywords
+- Consider [Alsoasked.com](http://alsoasked.com/) for relevant broader questions on topic
+- Also check topcial questions from [Quora.com](http://quora.com/) and [Reddit.com](http://reddit.com/)
+- Consider questions asked / prompts on Chatgpt and other LLMs
